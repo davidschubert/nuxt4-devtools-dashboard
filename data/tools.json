@@ -1,0 +1,17 @@
+[
+    {
+        "slug": "nuxt",
+        "name": "Nuxt",
+        "description": "Vue framework for building web apps."
+    },
+    {
+        "slug": "vite",
+        "name": "Vite",
+        "description": "Fast build tool for modern JavaScript."
+    },
+    {
+        "slug": "tailwind",
+        "name": "Tailwind",
+        "description": "Utility-first CSS framework."
+    }
+]
